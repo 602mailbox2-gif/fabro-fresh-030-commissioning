@@ -1,0 +1,18 @@
+digraph ImplementIssueLocal {
+    graph [
+        goal="Implement a GitHub issue via local child workflow (local commissioning equivalent)",
+        model_stylesheet="
+            * { model: fleet-code; }
+        "
+    ]
+    rankdir=LR
+    start [shape=Mdiamond, label="Start"]
+    exit  [shape=Msquare, label="Exit"]
+
+    plan [label="Plan", prompt="Fetch GitHub issue $goal using: gh issue view $goal --json number,title,body,labels,comments\n\nAnalyze what code changes are needed and write a concrete implementation plan to plan.md covering summary, files to modify, implementation steps, and test cases."]
+    implement [label="Implement", shape=house, stack.child_workflow="../implement-plan-local/workflow.fabro", manager.max_cycles=10]
+
+    start -> plan
+    plan -> implement [fidelity="summary:high"]
+    implement -> exit
+}
