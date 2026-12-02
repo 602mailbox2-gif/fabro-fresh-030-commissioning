@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"iterate_t1","node_label":"Iteration (rung 1, box)","handler_type":"agent","tool_name":"edit_file","tool_input":{"file_path":"/tmp/fabro/iteration.json","new_string":"test_mixed_lists_route_tax_to_taxable_lines","old_string":"test_taxable_mix_routes_tax_to_taxable_lines","replace_all":true}}

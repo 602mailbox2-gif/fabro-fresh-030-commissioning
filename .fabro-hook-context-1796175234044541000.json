@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_plan","node_label":"Plan the Task","handler_type":"agent","tool_name":"mcp__io__inputs","tool_input":{"name":"error.txt"}}

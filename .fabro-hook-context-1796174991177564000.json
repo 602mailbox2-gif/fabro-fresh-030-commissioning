@@ -1,1 +1,0 @@
-{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"plan_review_prep","node_label":"Prepare the plan review","handler_type":"command","edge_from":"plan_review_prep","edge_to":"plan_review"}

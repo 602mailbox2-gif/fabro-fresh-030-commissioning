@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","tool_name":"shell","tool_input":{"command":"cd \"$PWD\" && grep -c '^def test_' tests/test_pricing.py && python3 -c \"\ns='10000000000000000.07'\nprint(len(s.split('.')[0]))\n\"","description":"Count tests and expected whole digits"}}

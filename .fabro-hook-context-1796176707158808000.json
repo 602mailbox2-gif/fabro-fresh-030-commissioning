@@ -1,1 +1,0 @@
-{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"iterate_t1","node_label":"Iteration (rung 1, box)","handler_type":"agent","edge_from":"iterate_t1","edge_to":"task_block_gate"}

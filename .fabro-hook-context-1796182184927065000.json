@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_plan","node_label":"Plan the Task","handler_type":"agent","tool_name":"mcp__io__submit","tool_input":{"bug_class":"","context":"placeholder","edge_cases":[],"goals":[{"check":"bash .fabro/ci.sh","covers":[1],"files":[],"goal":"x","id":"g1"}],"risks":[]}}

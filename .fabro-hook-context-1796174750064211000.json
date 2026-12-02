@@ -1,1 +1,0 @@
-{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"prep","node_label":"Prep workspace and install deps","handler_type":"command","edge_from":"prep","edge_to":"plan"}

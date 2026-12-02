@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"iterate_t1","node_label":"Iteration (rung 1, box)","handler_type":"agent","tool_name":"grep","tool_input":{"path":"tests/test_pricing.py","pattern":"WIDGET"}}

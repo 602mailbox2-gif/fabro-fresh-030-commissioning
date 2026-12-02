@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"iterate_t1","node_label":"Iteration (rung 1, box)","handler_type":"agent","tool_name":"read_file","tool_input":{"file_path":"tests/test_pricing.py","limit":15,"offset":1}}

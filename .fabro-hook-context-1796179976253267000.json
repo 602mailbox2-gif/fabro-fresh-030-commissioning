@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_review","node_label":"Review the Task","handler_type":"agent","tool_name":"shell","tool_input":{"command":"cat README.md; echo \"=== .codex/instructions.md ===\"; cat .codex/instructions.md 2>/dev/null | head -60; echo \"=== ci.sh ===\"; cat .fabro/ci.sh"}}

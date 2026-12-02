@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","tool_name":"shell","tool_input":{"command":"cd \"$PWD\" && python3 -c \"e='1000000000000000000.07'; print(e=='1000000000000000000.07', len(e.split('.')[0]))\"","description":"Count expected whole digits in plan string"}}

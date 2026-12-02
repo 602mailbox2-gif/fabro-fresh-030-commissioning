@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_plan","node_label":"Plan the Task","handler_type":"agent","tool_name":"grep","tool_input":{"pattern":"test_negative_quantity_raises|test_invoice_summary|test_subtotal_and_tax|test_receive_and_reserve|test_insufficient_stock_raises"}}

@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_review","node_label":"Review the Task","handler_type":"agent","tool_name":"mcp__io__baseline_check","tool_input":{"command":"grep -c '^def test_' tests/test_pricing.py; bash .fabro/ci.sh 2>&1 | tail -3"}}

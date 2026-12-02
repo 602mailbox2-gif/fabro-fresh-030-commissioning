@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"plan_review","node_label":"Review the plan","handler_type":"agent","tool_name":"mcp__io__code_search","tool_input":{"pattern":"cents|currency"}}

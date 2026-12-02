@@ -1,1 +1,0 @@
-{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","edge_from":"task_refute","edge_to":"task_refute_check"}
