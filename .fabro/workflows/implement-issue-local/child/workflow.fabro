@@ -16,5 +16,5 @@ digraph ImplementPlanLocal {
 
     start -> implement -> verify -> review
     review -> exit [condition="outcome=succeeded"]
-    review -> implement [condition="outcome=failed"]
+    review -> implement
 }
