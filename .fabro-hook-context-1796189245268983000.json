@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","tool_name":"mcp__io__baseline_check","tool_input":{"command":"grep -c \"^def test_\" tests/test_pricing.py; grep -n \"0\\.015\" tests/test_pricing.py; echo rc=$?"}}
