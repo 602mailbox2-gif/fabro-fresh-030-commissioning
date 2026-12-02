@@ -1,6 +1,6 @@
 from decimal import Decimal
 import pytest
-from ordercalc import LineItem, calculate_subtotal, calculate_tax, calculate_total, format_invoice_summary
+from ordercalc import LineItem, calculate_subtotal, calculate_tax, calculate_total, format_currency, format_invoice_summary
 
 
 def test_subtotal_and_tax():
@@ -22,3 +22,29 @@ def test_invoice_summary():
     items = [LineItem("BOLT", 4, Decimal("2.50"), taxable=True)]
     out = format_invoice_summary("Acme", items, Decimal("0.10"))
     assert out == "Customer: Acme | Items: 1 | Total: $11.00"
+
+
+def test_currency_positive_cents():
+    assert format_currency(1250) == "12.50"
+    assert format_currency(100) == "1.00"
+
+
+def test_currency_zero_cents():
+    assert format_currency(0) == "0.00"
+
+
+def test_currency_single_digit_cents():
+    assert format_currency(5) == "0.05"
+    assert format_currency(7) == "0.07"
+
+
+def test_currency_negative_cents():
+    assert format_currency(-505) == "-5.05"
+    assert format_currency(-5) == "-0.05"
+
+
+def test_currency_large_cents_stay_exact():
+    big = 10**18 + 7
+    parts = format_currency(big).split(".")
+    assert len(parts[0]) == 17
+    assert parts[1] == "07"

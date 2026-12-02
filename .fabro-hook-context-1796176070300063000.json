@@ -1,0 +1,1 @@
+{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"excerpts","node_label":"Copy the code the dossier cites","handler_type":"command","edge_from":"excerpts","edge_to":"iterate_t1"}

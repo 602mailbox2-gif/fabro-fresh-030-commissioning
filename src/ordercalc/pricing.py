@@ -41,3 +41,10 @@ def format_invoice_summary(customer: str, items: list[LineItem], tax_rate: Decim
     tpl = Template("Customer: {{ customer }} | Items: {{ count }} | Total: ${{ total }}")
     total = calculate_total(items, tax_rate)
     return tpl.render(customer=customer, count=len(items), total=f"{total:.2f}")
+
+
+def format_currency(cents: int) -> str:
+    """Render integer cents as a USD string with exactly two fraction digits."""
+    sign = "-" if cents < 0 else ""
+    whole, frac = divmod(abs(cents), 100)
+    return f"{sign}{whole}.{frac:02d}"
