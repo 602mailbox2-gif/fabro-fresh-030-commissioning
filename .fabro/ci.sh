@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 set -euo pipefail
-pytest -q
+PYTHONPATH=src python3 -m pytest -q
