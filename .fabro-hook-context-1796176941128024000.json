@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","tool_name":"mcp__io__code_impact","tool_input":{"name":"format_invoice_summary"}}
