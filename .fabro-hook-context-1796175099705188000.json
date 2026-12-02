@@ -1,0 +1,1 @@
+{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"pick","node_label":"Next Iteration","handler_type":"command","edge_from":"pick","edge_to":"task_plan"}
