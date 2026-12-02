@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","tool_name":"read_file","tool_input":{"file_path":"/Users/macstudio512c/Fabro-Fresh-030/storage/scratch/20261201-01M8T5Q15XBM2T7MX7FQSWVZ5Y/petri/scopes/invocation-0-scope-0/work/src/ordercalc/__init__.py"}}

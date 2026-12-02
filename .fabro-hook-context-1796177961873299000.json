@@ -1,0 +1,1 @@
+{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute","node_label":"Refute the Task","handler_type":"agent","tool_name":"shell","tool_input":{"command":"cd \"$PWD\" && echo \"=== diff ===\" && git --no-pager diff HEAD -- src/ordercalc/pricing.py src/ordercalc/__init__.py tests/test_pricing.py","description":"Show task diff for source files"}}
