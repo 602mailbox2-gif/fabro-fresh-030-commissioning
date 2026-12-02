@@ -1,0 +1,1 @@
+{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"plan_review","node_label":"Review the plan","handler_type":"agent","edge_from":"plan_review","edge_to":"plan_review_gate"}
