@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_review","node_label":"Review the Task","handler_type":"agent","tool_name":"mcp__io__submit","tool_input":{"acceptance":[{"index":1,"met":false,"evidence":"tests/test_pricing.py:58"}],"findings":[],"responses":[],"summary":"d"}}

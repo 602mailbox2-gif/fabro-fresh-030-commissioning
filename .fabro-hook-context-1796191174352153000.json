@@ -1,1 +1,0 @@
-{"event":"pre_tool_use","run_id":"petri","workflow_name":"RalphV2","node_id":"task_refute_fb","node_label":"Refute the Task (hosted fallback)","handler_type":"agent","tool_name":"mcp__io__inputs","tool_input":{"name":"task.patch","part":8}}

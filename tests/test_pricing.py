@@ -34,29 +34,27 @@ def test_invoice_summary():
 
 
 def test_currency_positive_cents():
-    assert format_currency(1250) == "12.50"
-    assert format_currency(100) == "1.00"
+    assert format_currency(1250) == "$12.50"
+    assert format_currency(100) == "$1.00"
 
 
 def test_currency_zero_cents():
-    assert format_currency(0) == "0.00"
+    assert format_currency(0) == "$0.00"
 
 
 def test_currency_single_digit_cents():
-    assert format_currency(5) == "0.05"
-    assert format_currency(7) == "0.07"
+    assert format_currency(5) == "$0.05"
+    assert format_currency(7) == "$0.07"
 
 
 def test_currency_negative_cents():
-    assert format_currency(-505) == "-5.05"
-    assert format_currency(-5) == "-0.05"
+    assert format_currency(-505) == "-$5.05"
+    assert format_currency(-5) == "-$0.05"
 
 
 def test_currency_large_cents_stay_exact():
     big = 10**18 + 7
-    parts = format_currency(big).split(".")
-    assert len(parts[0]) == 17
-    assert parts[1] == "07"
+    assert format_currency(big) == "$10000000000000000.07"
 
 
 def test_empty_item_list_scales_to_zero():
@@ -76,6 +74,7 @@ def test_line_item_guard_rails():
 
 def test_sub_cent_quantizes_exactly():
     assert LineItem("X", 3, Decimal("0.01")).line_total() == Decimal("0.03")
+    assert LineItem("X", 1, Decimal("0.005")).line_total() == Decimal("0.01")
     assert LineItem("X", 3, Decimal("0.005")).line_total() == Decimal("0.02")
     assert LineItem("W", 0, Decimal("19.99")).line_total() == ZERO
     assert LineItem("Болт", 3, Decimal("0.01")).line_total() == Decimal("0.03")
@@ -105,10 +104,8 @@ def test_formatter_and_invoice_agree_on_cents():
     subtotal = calculate_subtotal(items)
     total = calculate_total(items, rate)
     summary = format_invoice_summary("Acme", items, rate)
-    rendered = summary.split("$", 1)[1]
     assert subtotal == Decimal("10.00")
     assert total == Decimal("11.00")
-    assert format_currency(1100) == "11.00"
-    assert rendered == f"{total:.2f}"
+    assert format_currency(1100) == "$11.00"
     assert summary == "Customer: Acme | Items: 1 | Total: $11.00"
-    assert rendered == "11.00"
+    assert summary.endswith(f"Total: {format_currency(1100)}")

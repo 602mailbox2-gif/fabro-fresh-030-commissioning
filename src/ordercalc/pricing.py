@@ -44,7 +44,7 @@ def format_invoice_summary(customer: str, items: list[LineItem], tax_rate: Decim
 
 
 def format_currency(cents: int) -> str:
-    """Render integer cents as a USD string with exactly two fraction digits."""
+    """Render integer cents as a USD string with leading '$' and two fraction digits."""
     sign = "-" if cents < 0 else ""
     whole, frac = divmod(abs(cents), 100)
-    return f"{sign}{whole}.{frac:02d}"
+    return f"{sign}${whole}.{frac:02d}"

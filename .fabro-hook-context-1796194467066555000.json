@@ -1,1 +1,0 @@
-{"event":"edge_selected","run_id":"petri","workflow_name":"RalphV2","node_id":"task_review_check","node_label":"Check the reviewer's result","handler_type":"command","edge_from":"task_review_check","edge_to":"task_review"}
