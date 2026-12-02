@@ -1,0 +1,20 @@
+digraph ImplementPlanLocal {
+    graph [
+        goal="Implement the written plan in plan.md and verify with pytest",
+        model_stylesheet="
+            * { model: fleet-code; }
+            .review { model: fleet-judge; }
+        "
+    ]
+    rankdir=LR
+    start [shape=Mdiamond, label="Start"]
+    exit  [shape=Msquare, label="Exit"]
+
+    implement [label="Implement Plan", prompt="Read plan.md carefully. Implement all required code changes and unit tests in the repository. Run `pytest -q` and ensure all tests pass."]
+    verify [label="Verify Tests", shape=parallelogram, script="pytest -q"]
+    review [label="Review", class="review", output_schema="routing", output_retries=2, prompt="Inspect git diff and pytest results against plan.md. Return outcome=succeeded if all acceptance criteria are met cleanly, otherwise outcome=failed with concrete defects."]
+
+    start -> implement -> verify -> review
+    review -> exit [condition="outcome=succeeded"]
+    review -> implement [condition="outcome=failed"]
+}
